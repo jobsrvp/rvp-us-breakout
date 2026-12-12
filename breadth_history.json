@@ -47073,5 +47073,12 @@
         "breadth_pct": 46.34,
         "near_high_pct": 21.98,
         "near_low_pct": 12.93
+    },
+    {
+        "date": "2026-12-12",
+        "time": "07:22:53",
+        "breadth_pct": 42.03,
+        "near_high_pct": 17.89,
+        "near_low_pct": 21.12
     }
 ]
