@@ -47136,5 +47136,12 @@
         "breadth_pct": 41.34,
         "near_high_pct": 19.05,
         "near_low_pct": 20.56
+    },
+    {
+        "date": "2027-01-01",
+        "time": "21:34:37",
+        "breadth_pct": 39.51,
+        "near_high_pct": 17.63,
+        "near_low_pct": 21.43
     }
 ]
